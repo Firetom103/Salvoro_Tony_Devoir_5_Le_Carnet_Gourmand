@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Le Carnet Gourmand</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script src="./assets/js/script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="fond">
+      <header>
+        <div class="conteneur">
+          <div class="conteneur-header">
+            <img
+              src="./assets/img/cuisine.png"
+              alt="Logo Le Carnet Gourmand"
+              class="logo"
+            />
+
+            <div class="header-texte">
+              <h1>Le Carnet Gourmand</h1>
+              <span>Avis des lecteurs</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <div class="separateur"></div>
+
+        <div class="conteneur">
+          <div class="centre">
+            <!-- ===== PARTIE GAUCHE : LA RECETTE ===== -->
+            <section class="gauche">
+              <h2>Pâtes crémeuses au citron</h2>
+              <span
+                >Laisser votre avis sir cette recette grâce au formulaire
+                ci-contre.
+              </span>
+
+              <section class="recette">
+                <h3>Ingrédients</h3>
+
+                <ul class="Ingrédients">
+                  <li>Pâtes</li>
+                  <li>Crème</li>
+                  <li>Citron</li>
+                  <li>Parmesan</li>
+                </ul>
+
+                <h3>Préparation</h3>
+
+                <ol class="preparation">
+                  <li>Cuire les pâtes.</li>
+                  <li>Mélanger la crème et le citron.</li>
+                  <li>Ajouter le parmesan.</li>
+                </ol>
+              </section>
+            </section>
+
+            <!-- ===== PARTIE DROITE : LE FORMULAIRE ===== -->
+            <section class="droite">
+              <h2>Laisser un commentaire</h2>
+              <div class="nom">
+                <label for="nom">Votre nom</label>
+                <input id="nom" type="text" placeholder="Ex : Léa" />
+                <small>Minimum 2 caractères</small>
+              </div>
+
+              <div class="avis">
+                <label for="avis">Votre commentaire</label>
+                <textarea
+                  id="avis"
+                  placeholder="Votre avis sur la recette..."
+                ></textarea>
+                <small>Minimum 10 caractères</small>
+              </div>
+              <!-- replacer le textarea -->
+              <button class="publier" type="submit">Publier</button>
+              <p class="erreur" role="alert"></p>
+            </section>
+          </div>
+        </div>
+
+        <div class="separateur"></div>
+      </main>
+
+      <footer>
+        <div class="conteneur">
+          <small>Devoir JavaScript -- front end</small>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
