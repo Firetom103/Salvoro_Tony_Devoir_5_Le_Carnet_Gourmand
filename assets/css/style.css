@@ -1,0 +1,259 @@
+/* ===== Base : styles généraux de la page ===== */
+
+* {
+  font-family: "Roboto", sans-serif;
+}
+
+.separateur {
+  height: 1px;
+  background-color: #ccc;
+  margin: 16px 0;
+}
+
+.conteneur {
+  padding: 0 16px;
+}
+
+.fond {
+  max-width: 1050px;
+  margin: 0 auto;
+  background-color: #f6f7fb;
+}
+/* ===== Header ===== */
+
+.conteneur-header {
+  display: flex;
+  align-items: center; /* centre le logo et le texte verticalement */
+  gap: 12px;
+}
+
+.header-texte {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* titre et sous-titre alignés à gauche */
+}
+
+.logo {
+  width: 15px;
+  height: 15px;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 11px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+}
+
+header h1 {
+  font-size: 1.1em;
+  color: #111827;
+  margin-bottom: 0;
+}
+
+header span {
+  font-size: 0.8em;
+  color: #6b7280;
+}
+
+/* ===== Corps de la page ===== */
+
+.centre {
+  display: flex;
+  gap: 20px;
+}
+
+.gauche {
+  display: inline-block;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  width: 558px;
+}
+
+.gauche span {
+  color: #6b7280;
+}
+
+.gauche h2 {
+  color: #111827;
+}
+
+.recette {
+  background-color: #f3f3f3;
+  border-radius: 12px;
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  color: #111827;
+}
+
+.recette h3 {
+  color: #111827;
+}
+
+.droite {
+  display: inline-block;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  width: 380px;
+}
+
+.droite h2 {
+  color: #111827;
+}
+
+/* ===== Formulaire ===== */
+
+.nom label {
+  font-weight: bold;
+  color: #111827;
+}
+
+.nom input {
+  width: 180px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: auto;
+}
+
+.nom {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.nom small {
+  margin: 15px 0px;
+  color: #6b7280;
+}
+
+.avis {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.avis textarea {
+  width: 180px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: auto;
+  height: 75px;
+}
+
+.avis label {
+  font-weight: bold;
+  color: #111827;
+}
+
+.avis small {
+  margin: 15px 0px;
+  color: #6b7280;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 12px;
+  height: 35px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #2563eb;
+  font-weight: bold;
+  color: #ffffff;
+  border: 0;
+}
+
+.erreur {
+  background-color: #fee2e2;
+  color: #dc2626;
+  border-radius: 12px;
+  width: 180px;
+  padding: 8px;
+  border-radius: 6px;
+  width: auto;
+}
+
+/* ===== Liste des commentaires ===== */
+
+.commentaires {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ===== Carte d'un commentaire ===== */
+.commentaire {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  text-align: left;
+}
+
+.commentaire strong {
+  display: block;
+  font-size: 16px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.commentaire p {
+  padding: 0 0 20px 0;
+  font-size: 16px;
+  color: #1e293b;
+}
+
+/* ===== Bouton Supprimer ===== */
+
+.commentaire .supprimer {
+  width: auto;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: #dc2626;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: none;
+}
+
+.commentaire .supprimer::before {
+  content: "🗑️";
+  font-size: 16px;
+  opacity: 0.6;
+}
+
+.commentaire .supprimer:hover {
+  text-decoration: underline;
+  background: none;
+}
+
+/* ===== Footer ===== */
+
+footer {
+  text-align: center;
+}
+
+/* ===== Responsive : sous 900px, tout passe en une colonne ===== */
+@media (max-width: 900px) {
+
+  .centre {
+    flex-direction: column;
+  }
+
+  .gauche,
+  .droite {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
